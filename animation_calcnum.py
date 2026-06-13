@@ -1,3 +1,11 @@
+''' 
+Código da Equipe 11:
+        Gabriel Phelippe Prado             15453730            
+        Ana Luiza Lasta Kodama             14651204
+        Matheus Vieira Fernandes           14615993
+        Renan Sawaya Sacamoto Calusa       13672280
+        Sandy da Costa Dutra               12544570
+'''
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.widgets import Slider, RadioButtons
